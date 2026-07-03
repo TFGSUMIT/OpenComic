@@ -1,0 +1,13 @@
+# test_chapter_progress.py
+import unittest
+from chapter import Chapter
+
+class TestChapterProgress(unittest.TestCase):
+    def test_set_progress(self):
+        chapter = Chapter('Test Chapter')
+        chapter.progress = 50
+        self.assertEqual(chapter.progress, 50)
+
+    def test_get_progress(self):
+        chapter = Chapter('Test Chapter')
+        self.assertEqual(chapter.progress, 0)
